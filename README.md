@@ -1,4 +1,5 @@
-Activity 2: System Requirements
+# Activity 2: System Requirements
+
 Problem
 In LCC, employees set their performance targets at the beginning of each rating period and submit their accomplishments at the end using paper forms. Supervisors manually calculate the ratings, which takes time and may lead to errors. Employees also have difficulty understanding how their final performance ratings were calculated.
 Our system, TargetLumina, aims to make this process easier by providing a digital platform where employees can manage their targets and accomplishments, supervisors can evaluate performance, and HR administrators can manage rating periods and monitor employee ratings.
